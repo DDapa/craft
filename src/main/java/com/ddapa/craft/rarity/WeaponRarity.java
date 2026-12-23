@@ -93,7 +93,7 @@ public final class WeaponRarity {
                                       String name,
                                       double amount,
                                       UUID id) {
-        event.getModifiers().put(attribute,
+        event.addModifier(attribute,
                 new AttributeModifier(id, name, amount, AttributeModifier.Operation.MULTIPLY_TOTAL));
     }
 
