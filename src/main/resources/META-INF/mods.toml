@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT"
+
+[[mods]]
+modId="craft"
+version="1.0.0"
+displayName="Craft - Weapon Rarity"
+authors="DDapa"
+description='''
+Adds randomly generated weapon rarity, attribute bonuses and colored particle auras.
+'''
+
+[[dependencies.craft]]
+modId="forge"
+mandatory=true
+versionRange="[40.2.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.craft]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.18.2,1.19)"
+ordering="NONE"
+side="BOTH"
