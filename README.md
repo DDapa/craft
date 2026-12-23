@@ -18,10 +18,10 @@
 
 ## Сборка
 
-Требуется JDK 17.
+Требуются JDK 17 и установленный Gradle.
 
 ```bash
-./gradlew build
+gradle build
 ```
 
 Готовый JAR появится в `build/libs/`.
